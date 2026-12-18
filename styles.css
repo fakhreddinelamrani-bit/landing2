@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    text-shadow: 0 0 2px white;
+}
+
+#hero-section {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-image: url("images/main-city-image.jpg");
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero-section h1,h4 {
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+.main-title1 {
+    background-color: #6e0d25;
+    margin-bottom: 10px;
+
+}
+.main-description {
+    background-color: #dcab6b;
+    margin-top: 0;
+}
+
+
+#second-section {
+    background-color: #ffffb3;
+    padding: 15px 0 20 0;
+}
+.main-title2 {
+    margin-top: 0;
+    padding: 20px;
+}
+#places {
+    display: flex;
+    justify-content: space-evenly;
+}
+.img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+#last-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 200px;
+    border-radius: 10px;
+    border-bottom: 5px solid black;
+    background-color: #dcab6b;
+    padding: 20px 0;
+    margin: 50px auto;
+}
+
+
+.me {
+    width: 150px;
+    height: 200px;
+    margin-right: 20px;
+    object-fit: cover;
+    border-radius: 10px;
+}
